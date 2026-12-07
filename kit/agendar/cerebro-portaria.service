@@ -1,0 +1,8 @@
+[Unit]
+Description=Portaria do cérebro: valida a caixa de entrada e refaz as fichas
+
+[Service]
+Type=oneshot
+# Troque %h/negocio pela pasta onde você rodou o instalar.sh
+WorkingDirectory=%h/negocio
+ExecStart=/bin/sh -c 'python3 -I portaria/validar.py cerebro; python3 -I portaria/fichas.py cerebro'

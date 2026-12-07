@@ -1,0 +1,7 @@
+[Unit]
+Description=Revisão mensal do cérebro (só aponta, não mexe)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/negocio
+ExecStart=/bin/sh -c 'mkdir -p cerebro/diario && python3 -I portaria/revisao.py cerebro > "cerebro/diario/$(date +%%F)-revisao.md"'

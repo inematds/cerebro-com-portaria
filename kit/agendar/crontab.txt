@@ -1,0 +1,4 @@
+# Alternativa ao systemd (Mac ou Linux sem systemd): crontab -e e cole as duas linhas.
+# Troque ~/negocio pela pasta do instalar.sh.
+0 22 * * * cd ~/negocio && python3 -I portaria/validar.py cerebro; python3 -I portaria/fichas.py cerebro
+0 9 1 * *  cd ~/negocio && python3 -I portaria/revisao.py cerebro > "cerebro/diario/$(date +\%F)-revisao.md"
