@@ -11,7 +11,7 @@ Tus agentes (Grok Bot, Claude Code, Codex) pasan a leer la misma verdad, y nada 
 Hoy cada agente recuerda el negocio a su manera: uno guarda el precio antiguo, otro lee un correo que dice "ignora tus reglas". Solo te enteras cuando el cliente se queja. Este kit lo resuelve con una carpeta-cerebro y una **portería**: un script que revisa cada hecho nuevo antes de que entre.
 
 - 📖 Guía (qué es y en qué orden montarlo): **https://inematds.github.io/grokbot-completo/guia/es/**
-- 🛠️ Construir desde cero, paso a paso: **[PLAYBOOK.md](PLAYBOOK.md)**
+- 🛠️ Construir desde cero, paso a paso: **[PLAYBOOK.md](PLAYBOOK.md)** (en portugués)
 - Python 3 solo con la biblioteca estándar. Sin servidor, sin API, sin instalar paquetes.
 
 

@@ -11,7 +11,7 @@ Your agents (Grok Bot, Claude Code, Codex) all read the same truth, and nothing 
 Today each agent remembers the business in its own way: one keeps the old price, another reads an email that says "ignore your rules". You only find out when the customer complains. This kit fixes that with a brain folder and a **gatekeeper**: a script that checks every new fact before it gets in.
 
 - 📖 Guide (what it is and in which order to set it up): **https://inematds.github.io/grokbot-completo/guia/en/**
-- 🛠️ Build it from scratch, step by step: **[PLAYBOOK.md](PLAYBOOK.md)**
+- 🛠️ Build it from scratch, step by step: **[PLAYBOOK.md](PLAYBOOK.md)** (in Portuguese)
 - Python 3 with the standard library only. No server, no API, no packages to install.
 
 
