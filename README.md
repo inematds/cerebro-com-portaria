@@ -1,6 +1,6 @@
-# grokbot-completo — cérebro com portaria para a sua equipe de agentes
+# Cérebro com portaria — um cérebro só para a sua equipe de agentes
 
-[![Cérebro com portaria](guia/assets/banner.jpg)](https://inematds.github.io/grokbot-completo/guia/)
+[![Cérebro com portaria](guia/assets/banner.jpg)](https://inematds.github.io/cerebro-com-portaria/guia/)
 
 **🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Seus agentes (Grok Bot, Claude Code, Codex) passam a ler a mesma verdade, e nada
 
 Hoje cada agente lembra o negócio do seu jeito: um guarda o preço antigo, outro lê um e-mail que diz "ignore suas regras". Você só descobre quando o cliente reclama. Este kit resolve isso com uma pasta-cérebro e uma **portaria**: um script que confere cada fato novo antes de ele entrar.
 
-- 📖 Guia (o que é e em que ordem montar): **https://inematds.github.io/grokbot-completo/guia/**
+- 📖 Guia (o que é e em que ordem montar): **https://inematds.github.io/cerebro-com-portaria/guia/**
 - 🛠️ Construir do zero, passo a passo: **[PLAYBOOK.md](PLAYBOOK.md)**
 - Python 3 só com a biblioteca padrão. Sem servidor, sem API, sem instalar pacote.
 
@@ -20,7 +20,7 @@ Hoje cada agente lembra o negócio do seu jeito: um guarda o preço antigo, outr
 Cole na sua IA (Claude Code ou Codex). Ela explica antes e não muda nada sem o seu sim:
 
 ```text
-Leia o repositório https://github.com/inematds/grokbot-completo (o README, o kit/AGENTS.md e a pasta kit/portaria). Depois me pergunte como é o meu negócio, quais agentes de IA eu uso (Claude Code, Codex, Grok Bot ou outro) e onde ficam hoje os preços, os clientes, as regras e as decisões. Me diga, em linguagem simples, o que mudaria se todos os meus agentes lessem uma pasta só, e que tipo de dado a portaria barraria no meu caso. Não instale nem mude nada antes do meu sim. Com o meu sim: rode o teste do kit e me mostre o resultado, instale o cérebro numa pasta que eu escolher, me entreviste para preencher o que não muda (quem somos, tom, regras), mostre um fato meu passando pela portaria e um sendo barrado, ligue a portaria para rodar todo dia às 22h e, se eu usar o Grok Bot, me guie para ligar os bots à mesma pasta.
+Leia o repositório https://github.com/inematds/cerebro-com-portaria (o README, o kit/AGENTS.md e a pasta kit/portaria). Depois me pergunte como é o meu negócio, quais agentes de IA eu uso (Claude Code, Codex, Grok Bot ou outro) e onde ficam hoje os preços, os clientes, as regras e as decisões. Me diga, em linguagem simples, o que mudaria se todos os meus agentes lessem uma pasta só, e que tipo de dado a portaria barraria no meu caso. Não instale nem mude nada antes do meu sim. Com o meu sim: rode o teste do kit e me mostre o resultado, instale o cérebro numa pasta que eu escolher, me entreviste para preencher o que não muda (quem somos, tom, regras), mostre um fato meu passando pela portaria e um sendo barrado, ligue a portaria para rodar todo dia às 22h e, se eu usar o Grok Bot, me guie para ligar os bots à mesma pasta.
 ```
 
 ---
@@ -43,8 +43,8 @@ Leia o repositório https://github.com/inematds/grokbot-completo (o README, o ki
 ## Instalação técnica
 
 ```bash
-git clone https://github.com/inematds/grokbot-completo ~/projetos/grokbot-completo
-bash ~/projetos/grokbot-completo/kit/instalar.sh ~/negocio
+git clone https://github.com/inematds/cerebro-com-portaria ~/projetos/cerebro-com-portaria
+bash ~/projetos/cerebro-com-portaria/kit/instalar.sh ~/negocio
 python3 ~/negocio/portaria/validar.py --checar ~/negocio/cerebro
 ```
 

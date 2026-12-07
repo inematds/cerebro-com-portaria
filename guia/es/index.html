@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  Guía (ES) del kit "Cerebro con portería" (grokbot-completo). Traducida de la versión PT.
+  Guía (ES) del kit "Cerebro con portería" (cerebro-com-portaria). Traducida de la versión PT.
 -->
 <html lang="es">
 <head>
@@ -10,10 +10,10 @@
 <meta name="description" content="Kit gratuito de INEMA. Grok Bot, Claude Code y Codex leen la misma carpeta, y una portería revisa cada dato nuevo: fuente, quién lo dijo y fecha. Teléfonos, contraseñas y órdenes disfrazadas se quedan fuera.">
 <meta property="og:title" content="Cerebro con portería">
 <meta property="og:description" content="Un solo cerebro. Nada entra sin prueba. La trampa se queda en la puerta. Kit gratuito en inema.club, directo en internet.">
-<meta property="og:image" content="https://inematds.github.io/grokbot-completo/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/grokbot-completo/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/grokbot-completo/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/grokbot-completo/guia/es/">
+<meta property="og:image" content="https://inematds.github.io/cerebro-com-portaria/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/cerebro-com-portaria/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/cerebro-com-portaria/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/cerebro-com-portaria/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -351,7 +351,7 @@
   .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
   .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
   @media (max-width:900px){.jeito-l{grid-template-columns:1fr}.jl-diag{max-width:380px;width:100%;margin:0 auto}}
-  /* grokbot-completo: padrão v2 (manchete curta, banner no topo) */
+  /* cerebro-com-portaria: padrão v2 (manchete curta, banner no topo) */
   .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
   .hero .f2,.hero .f1{align-self:start}
   @media (max-width:900px){ .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)} .hero .wrap{grid-template-areas:"top" "bot" "f2" "f1"} }
@@ -717,13 +717,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar el pedido</span></button>
     </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/grokbot-completo (el README, el kit/AGENTS.md y la carpeta kit/portaria). Después pregúntame cómo es mi negocio, qué agentes de IA uso (Claude Code, Codex, Grok Bot u otro) y dónde están hoy los precios, los clientes, las reglas y las decisiones. Dime, en lenguaje sencillo, qué cambiaría si todos mis agentes leyeran una sola carpeta, y qué tipo de dato bloquearía la portería en mi caso. No instales ni cambies nada antes de mi sí. Con mi sí: ejecuta la prueba del kit y muéstrame el resultado, instala el cerebro en una carpeta que yo elija, entrevístame para llenar lo que no cambia (quiénes somos, tono, reglas), muéstrame un dato mío pasando por la portería y otro siendo bloqueado, programa la portería para que se ejecute todos los días a las 22h y, si uso el Grok Bot, guíame para conectar los bots a la misma carpeta.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/cerebro-com-portaria (el README, el kit/AGENTS.md y la carpeta kit/portaria). Después pregúntame cómo es mi negocio, qué agentes de IA uso (Claude Code, Codex, Grok Bot u otro) y dónde están hoy los precios, los clientes, las reglas y las decisiones. Dime, en lenguaje sencillo, qué cambiaría si todos mis agentes leyeran una sola carpeta, y qué tipo de dato bloquearía la portería en mi caso. No instales ni cambies nada antes de mi sí. Con mi sí: ejecuta la prueba del kit y muéstrame el resultado, instala el cerebro en una carpeta que yo elija, entrevístame para llenar lo que no cambia (quiénes somos, tono, reglas), muéstrame un dato mío pasando por la portería y otro siendo bloqueado, programa la portería para que se ejecute todos los días a las 22h y, si uso el Grok Bot, guíame para conectar los bots a la misma carpeta.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>¿Solo quieres entenderlo, sin instalar?</h3><p class="mut">Los cuatro flujos animados de arriba son la explicación completa. No hay versión en línea para usar, porque la carpeta y la portería quedan en tu computadora.</p></div>
-    <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: es una carpeta con programas pequeños, que tu IA copia. Todo está en el repositorio <a href="https://github.com/inematds/grokbot-completo" target="_blank" rel="noopener">github.com/inematds/grokbot-completo</a>.</p></div>
-    <div class="bloco"><h3>¿Quieres construirlo desde cero?</h3><p class="mut">El <a href="https://github.com/inematds/grokbot-completo/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">manual de construcción (playbook)</a> (en portugués) va de la carpeta vacía al sistema funcionando, con los pedidos para la IA y cómo verificar cada paso. La parte técnica del kit está en el <a href="https://github.com/inematds/grokbot-completo#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: es una carpeta con programas pequeños, que tu IA copia. Todo está en el repositorio <a href="https://github.com/inematds/cerebro-com-portaria" target="_blank" rel="noopener">github.com/inematds/cerebro-com-portaria</a>.</p></div>
+    <div class="bloco"><h3>¿Quieres construirlo desde cero?</h3><p class="mut">El <a href="https://github.com/inematds/cerebro-com-portaria/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">manual de construcción (playbook)</a> (en portugués) va de la carpeta vacía al sistema funcionando, con los pedidos para la IA y cómo verificar cada paso. La parte técnica del kit está en el <a href="https://github.com/inematds/cerebro-com-portaria#readme" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -774,7 +774,7 @@
   <nav aria-label="Pie de página">
     <span>Cerebro con portería · kit de INEMA</span>
     <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/grokbot-completo" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://github.com/inematds/cerebro-com-portaria" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
@@ -782,7 +782,7 @@
 <script>
 (function(){
   /* tema: sai do topo e vai para o rodapé */
-  var K='grokbot-completo-theme', b=document.body, t=document.getElementById('tema');
+  var K='cerebro-com-portaria-theme', b=document.body, t=document.getElementById('tema');
   function rot(){ t.textContent = b.classList.contains('light') ? 'Tema oscuro' : 'Tema claro'; }
   try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
   rot();

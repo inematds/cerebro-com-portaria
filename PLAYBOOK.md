@@ -40,7 +40,7 @@ Atalho: se você só quer usar, pule para o [passo 11](#passo-11--instalar-o-kit
 
 Testado em Linux (Ubuntu, dez/2026). Legenda: 🧠 você · ⚙️ script/timer · 🤖 Claude Code/Codex.
 
-**Como usar este playbook.** Arquivo curto aparece inteiro aqui. Arquivo longo aparece como prompt: você cola no Claude Code ou no Codex, ele escreve o arquivo, e os canários (passo 5) dizem se ficou certo. Se preferir copiar o pronto, todos os arquivos estão no repositório `inematds/grokbot-completo`.
+**Como usar este playbook.** Arquivo curto aparece inteiro aqui. Arquivo longo aparece como prompt: você cola no Claude Code ou no Codex, ele escreve o arquivo, e os canários (passo 5) dizem se ficou certo. Se preferir copiar o pronto, todos os arquivos estão no repositório `inematds/cerebro-com-portaria`.
 
 **Palavras que aparecem aqui:**
 - **agente**: um assistente de IA que faz tarefas sozinho (Claude Code, Codex, um bot do Grok Bot).
@@ -55,7 +55,7 @@ Testado em Linux (Ubuntu, dez/2026). Legenda: 🧠 você · ⚙️ script/timer 
 ## A árvore final
 
 ```
-grokbot-completo/
+cerebro-com-portaria/
 ├── PLAYBOOK.md                  este arquivo
 ├── README.md                    resumo e operação
 ├── test/
@@ -328,7 +328,7 @@ Conferência (depois do passo 11, dentro da pasta do negócio):
 
 ```bash
 cd ~/negocio
-cp ~/projetos/grokbot-completo/kit/portaria/canarios/bons/horario.md cerebro/caixa-entrada/
+cp ~/projetos/cerebro-com-portaria/kit/portaria/canarios/bons/horario.md cerebro/caixa-entrada/
 python3 portaria/validar.py cerebro && python3 portaria/fichas.py cerebro
 ```
 
@@ -433,8 +433,8 @@ Objetivo: pôr o kit numa pasta do seu negócio. 🧠
 Se você construiu nos passos 1 a 10, use o seu: `bash ~/projetos/meu-kit/kit/instalar.sh ~/negocio`. Se pulou direto para cá, use o pronto:
 
 ```bash
-git clone https://github.com/inematds/grokbot-completo ~/projetos/grokbot-completo
-bash ~/projetos/grokbot-completo/kit/instalar.sh ~/negocio
+git clone https://github.com/inematds/cerebro-com-portaria ~/projetos/cerebro-com-portaria
+bash ~/projetos/cerebro-com-portaria/kit/instalar.sh ~/negocio
 python3 ~/negocio/portaria/validar.py --checar ~/negocio/cerebro
 ```
 

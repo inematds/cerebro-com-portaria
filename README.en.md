@@ -1,6 +1,6 @@
-# grokbot-completo — a brain with a gatekeeper for your agent team
+# A brain with a gatekeeper — one brain for your whole agent team
 
-[![A brain with a gatekeeper](guia/assets/banner-en.jpg)](https://inematds.github.io/grokbot-completo/guia/en/)
+[![A brain with a gatekeeper](guia/assets/banner-en.jpg)](https://inematds.github.io/cerebro-com-portaria/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 English · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Your agents (Grok Bot, Claude Code, Codex) all read the same truth, and nothing 
 
 Today each agent remembers the business in its own way: one keeps the old price, another reads an email that says "ignore your rules". You only find out when the customer complains. This kit fixes that with a brain folder and a **gatekeeper**: a script that checks every new fact before it gets in.
 
-- 📖 Guide (what it is and in which order to set it up): **https://inematds.github.io/grokbot-completo/guia/en/**
+- 📖 Guide (what it is and in which order to set it up): **https://inematds.github.io/cerebro-com-portaria/guia/en/**
 - 🛠️ Build it from scratch, step by step: **[PLAYBOOK.md](PLAYBOOK.md)** (in Portuguese)
 - Python 3 with the standard library only. No server, no API, no packages to install.
 
@@ -20,7 +20,7 @@ Today each agent remembers the business in its own way: one keeps the old price,
 Paste this into your AI (Claude Code or Codex). It explains first and changes nothing without your yes:
 
 ```text
-Read the repository https://github.com/inematds/grokbot-completo (the README, kit/AGENTS.md and the kit/portaria folder). Then ask me what my business is like, which AI agents I use (Claude Code, Codex, Grok Bot or another) and where my prices, customers, rules and decisions live today. Tell me, in plain language, what would change if all my agents read a single folder, and what kind of data the gatekeeper would block in my case. Don't install or change anything before I say yes. Once I say yes: run the kit's test and show me the result, install the brain in a folder I choose, interview me to fill in what doesn't change (who we are, tone, rules), show one of my facts passing through the gatekeeper and one being blocked, set the gatekeeper to run every day at 22h and, if I use Grok Bot, guide me through connecting the bots to the same folder.
+Read the repository https://github.com/inematds/cerebro-com-portaria (the README, kit/AGENTS.md and the kit/portaria folder). Then ask me what my business is like, which AI agents I use (Claude Code, Codex, Grok Bot or another) and where my prices, customers, rules and decisions live today. Tell me, in plain language, what would change if all my agents read a single folder, and what kind of data the gatekeeper would block in my case. Don't install or change anything before I say yes. Once I say yes: run the kit's test and show me the result, install the brain in a folder I choose, interview me to fill in what doesn't change (who we are, tone, rules), show one of my facts passing through the gatekeeper and one being blocked, set the gatekeeper to run every day at 22h and, if I use Grok Bot, guide me through connecting the bots to the same folder.
 ```
 
 ---
@@ -43,8 +43,8 @@ Read the repository https://github.com/inematds/grokbot-completo (the README, ki
 ## Technical installation
 
 ```bash
-git clone https://github.com/inematds/grokbot-completo ~/projetos/grokbot-completo
-bash ~/projetos/grokbot-completo/kit/instalar.sh ~/negocio
+git clone https://github.com/inematds/cerebro-com-portaria ~/projetos/cerebro-com-portaria
+bash ~/projetos/cerebro-com-portaria/kit/instalar.sh ~/negocio
 python3 ~/negocio/portaria/validar.py --checar ~/negocio/cerebro
 ```
 
