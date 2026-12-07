@@ -1,3 +1,4 @@
 longrun/
 __pycache__/
 *.pyc
+*.codex.log

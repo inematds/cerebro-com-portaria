@@ -1,6 +1,10 @@
 # grokbot-completo — cérebro com portaria para a sua equipe de agentes
 
+[![Cérebro com portaria](guia/assets/banner.jpg)](https://inematds.github.io/grokbot-completo/guia/)
+
 **🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## O que é
 
 Seus agentes (Grok Bot, Claude Code, Codex) passam a ler a mesma verdade, e nada entra nela sem fonte, autoridade e data. Telefone, senha e ordem disfarçada ficam barrados na porta.
 
@@ -9,6 +13,17 @@ Hoje cada agente lembra o negócio do seu jeito: um guarda o preço antigo, outr
 - 📖 Guia (o que é e em que ordem montar): **https://inematds.github.io/grokbot-completo/guia/**
 - 🛠️ Construir do zero, passo a passo: **[PLAYBOOK.md](PLAYBOOK.md)**
 - Python 3 só com a biblioteca padrão. Sem servidor, sem API, sem instalar pacote.
+
+
+## Comece pela sua IA
+
+Cole na sua IA (Claude Code ou Codex). Ela explica antes e não muda nada sem o seu sim:
+
+```text
+Leia o repositório https://github.com/inematds/grokbot-completo (o README, o kit/AGENTS.md e a pasta kit/portaria). Depois me pergunte como é o meu negócio, quais agentes de IA eu uso (Claude Code, Codex, Grok Bot ou outro) e onde ficam hoje os preços, os clientes, as regras e as decisões. Me diga, em linguagem simples, o que mudaria se todos os meus agentes lessem uma pasta só, e que tipo de dado a portaria barraria no meu caso. Não instale nem mude nada antes do meu sim. Com o meu sim: rode o teste do kit e me mostre o resultado, instale o cérebro numa pasta que eu escolher, me entreviste para preencher o que não muda (quem somos, tom, regras), mostre um fato meu passando pela portaria e um sendo barrado, ligue a portaria para rodar todo dia às 22h e, se eu usar o Grok Bot, me guie para ligar os bots à mesma pasta.
+```
+
+---
 
 ## O que vem no kit
 
@@ -25,7 +40,7 @@ Hoje cada agente lembra o negócio do seu jeito: um guarda o preço antigo, outr
 | `kit/grokbot/` | como os bots do Grok Bot leem a mesma pasta |
 | `kit/AGENTS.md` | as 9 regras que todo agente lê ao abrir (o `CLAUDE.md` só aponta para ele) |
 
-## Instalar
+## Instalação técnica
 
 ```bash
 git clone https://github.com/inematds/grokbot-completo ~/projetos/grokbot-completo
