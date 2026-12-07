@@ -284,7 +284,7 @@ Conferência: `python3 kit/portaria/canarios.py` → `canarios: 16 ruins barrado
 
 Objetivo: provar que os canários pegam uma portaria estragada. ⚙️
 
-Copie a portaria para uma pasta temporária, desligue uma regra e rode os canários. Eles **têm de falhar**. O `test/run.sh` faz isso para quatro regras (injeção, contato, segredo, data no futuro):
+Copie a portaria para uma pasta temporária, desligue uma regra e rode os canários. Eles **têm de falhar**. O trecho em Python abaixo só faz isto: abre a cópia do `validar.py` e troca a linha que procura ordem disfarçada por `if False:`, que nunca é verdade. O `test/run.sh` faz isso para quatro regras (injeção, contato, segredo, data no futuro):
 
 ```bash
 cp -r kit/portaria /tmp/mut
@@ -397,7 +397,7 @@ WantedBy=timers.target
 ```
 
 ```ini
-# cerebro-portaria.service  (troque %h/negocio pela sua pasta)
+# cerebro-portaria.service  (%h = a sua pasta pessoal, a home; troque %h/negocio pela pasta do seu negócio)
 [Service]
 Type=oneshot
 WorkingDirectory=%h/negocio
@@ -428,7 +428,9 @@ Conferência:
 
 ## Passo 11 — Instalar o kit pronto numa pasta do seu negócio
 
-Objetivo: usar sem construir. 🧠
+Objetivo: pôr o kit numa pasta do seu negócio. 🧠
+
+Se você construiu nos passos 1 a 10, use o seu: `bash ~/projetos/meu-kit/kit/instalar.sh ~/negocio`. Se pulou direto para cá, use o pronto:
 
 ```bash
 git clone https://github.com/inematds/grokbot-completo ~/projetos/grokbot-completo
